@@ -1,0 +1,129 @@
+:root {
+  /* Light Mode Colors */
+  --color-primary: #ff774b;
+  --color-secondary: #7b93ff;
+  --color-accent: #9d6ae2;
+  --color-text: #333;
+  --color-subtext: #555;
+  --color-white: #ffffff;
+  --color-light-bg: #fdf6f0;
+  --color-light-bg-alt: #f6f9ff;
+  --color-border: #ccc;
+
+  /* Gradients */
+  --gradient-bg: linear-gradient(to bottom right, var(--color-light-bg), var(--color-light-bg-alt));
+  --gradient-primary: linear-gradient(to right, var(--color-primary), var(--color-secondary));
+
+  /* Shadows */
+  --shadow-light: 0 0.3vh 0.8vh rgba(0, 0, 0, 0.05);
+  --shadow-medium: 0 0.5vh 1.5vh rgba(0, 0, 0, 0.1);
+}
+
+.darkmode {
+  --color-primary: #ff774b;
+  --color-secondary: #001885;
+  --color-accent: #511d95;
+  --color-text: #cccccc;
+  --color-subtext: #aaaaaa;
+  --color-white: #262626;
+  --color-light-bg: #0d0702;
+  --color-light-bg-alt: #1a1410;
+  --color-border: #333333;
+  --gradient-bg: linear-gradient(to bottom right, var(--color-light-bg), var(--color-light-bg-alt));
+  --gradient-primary: linear-gradient(to right, var(--color-primary), var(--color-secondary));
+  --shadow-light: 0 0.3vh 0.8vh rgba(0, 0, 0, 0.4);
+  --shadow-medium: 0 0.5vh 1.5vh rgba(0, 0, 0, 0.6);
+}
+
+body {
+  background: var(--gradient-bg);
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  color: var(--color-text);
+}
+
+/* Background Bar */
+.background-bar {
+  background: var(--gradient-primary);
+  padding: 3rem 0;
+  margin-top: 5rem;  /* ⬅️ pushes it further down for spacing */
+}
+
+
+.ui-container {
+  display: flex;
+  gap: 1.5rem;
+  justify-content: center;
+  flex-wrap: wrap;
+
+
+}
+
+
+
+.ui-card {
+  background: var(--color-white);
+  padding: 1.5rem;
+  border-radius: 1rem;
+  box-shadow: var(--shadow-medium);
+  width: 200px;
+  text-align: center;
+}
+
+.ui-card h3 {
+  margin: 1rem 0 0.5rem;
+  font-size: 1.1rem;
+}
+
+.ui-card p {
+  font-size: 0.9rem;
+  color: var(--color-subtext);
+}
+
+/* Icon Styles */
+.icon {
+  width: 50px;
+  height: 50px;
+  margin: 0 auto;
+  border-radius: 10px;
+  background: var(--gradient-primary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.icon-danger {
+  background: var(--color-primary);
+}
+
+.icon-location {
+  background: var(--color-secondary);
+}
+
+.icon-cap {
+  background: var(--color-accent);
+}
+
+.ui-card-link {
+  text-decoration: none;
+  display: inline-block;
+  transition: transform 0.3s ease;
+}
+
+.ui-card-link:hover .ui-card {
+  transform: scale(1.08);
+  box-shadow: 0 1rem 2rem rgba(0, 0, 0, 0.15);
+}
+
+.ui-card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+
+  .ui-container .ui-card h3,
+.ui-container .ui-card p {
+  color: var(--color-text); /* consistent dark/light depending on mode */
+}
+
+

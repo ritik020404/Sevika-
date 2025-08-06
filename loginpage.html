@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sevika Registration</title>
+  <link rel="stylesheet" href="loginpage.css" />
+</head>
+<body>
+  <!-- Navbar -->
+  <header class="navbar">
+    <div class="navbar-container">
+      <div class="logo-section">
+        <img src="https://placehold.co/40x40" alt="Sevika Logo" class="logo-img" />
+        <span class="brand">Sevika</span>
+      </div>
+      <nav class="nav-links">
+        <a href="sevika.html">Home</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Registration Form -->
+  <main class="form-wrapper">
+    <h2 class="form-title">Sevika Registration</h2>
+    <form class="registration-form">
+      <div class="form-row">
+        <div class="form-group">
+          <label>First Name</label>
+          <input type="text" id="firstName" />
+        </div>
+        <div class="form-group">
+          <label>Last Name</label>
+          <input type="text" id="lastName" />
+        </div>
+      </div>
+
+      <div class="form-row">
+        <div class="form-group">
+          <label>Date of Birth</label>
+          <input type="date" id="dob" />
+        </div>
+        <div class="form-group">
+          <label>Gender</label>
+          <select id="gender">
+            <option value="">Select Gender</option>
+            <option>Male</option>
+            <option>Female</option>
+            <option>Other</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="form-group">
+        <label>Father's Name</label>
+        <input type="text" id="fatherName" />
+      </div>
+
+      <div class="form-row">
+        <div class="form-group">
+          <label>Contact</label>
+          <input type="tel" id="contact" />
+        </div>
+        <div class="form-group">
+          <label>Email</label>
+          <input type="email" id="email" />
+        </div>
+      </div>
+
+      <div class="form-group">
+        <label>Qualification</label>
+        <select id="qualification">
+          <option value="">Select</option>
+          <option>Matriculation</option>
+          <option>Intermediate</option>
+          <option>Graduation</option>
+          <option>Post-Graduation</option>
+          <option>Ph.D</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label>Category</label>
+        <select id="category">
+          <option value="">Select</option>
+          <option>General</option>
+          <option>OBC</option>
+          <option>SC</option>
+          <option>ST</option>
+          <option>EWS</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label>State</label>
+        <select id="state">
+          <option value="">Select</option>
+          <option>Delhi</option>
+          <option>Bihar</option>
+          <option>Jharkhand</option>
+        </select>
+      </div>
+
+      <div class="form-row">
+        <div class="form-group">
+          <label>Income</label>
+          <input type="number" id="income" />
+        </div>
+        <div class="form-group">
+          <label>Occupation</label>
+          <input type="text" id="occupation" />
+        </div>
+      </div>
+
+      <div class="submit-section">
+        <button type="button" class="submit-btn" onclick="handleLogin()">Submit Registration</button>
+      </div>
+    </form>
+
+    <!-- Dialog Box -->
+    <div id="loginMessage" class="dialog hidden">
+      <span id="messageIcon">✅</span>
+      <span id="messageText">Login Successful</span>
+    </div>
+  </main>
+
+  <script type="module" src="loginpage.js"></script>
+</body>
+</html>
